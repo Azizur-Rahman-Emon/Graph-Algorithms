@@ -15,8 +15,8 @@ void dfs(int src)
         }
         if (!vis[child])
         {
-            dfs(child);
             parent[child]=src;
+            dfs(child);
         }
     }
 }
